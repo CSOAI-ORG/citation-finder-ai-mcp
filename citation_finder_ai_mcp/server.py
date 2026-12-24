@@ -3,7 +3,7 @@
 Find and format academic citations in APA, MLA, Chicago, and BibTeX styles. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, re, hashlib
 from datetime import datetime, timezone
